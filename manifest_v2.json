@@ -62,10 +62,14 @@
       ]
     },
     "xmrw6": {
-      "version": "2.0.0",
+      "version": "2.0.1",
       "file_name": "downloads/chaos-full-rw6.bin",
-      "versionCode": 131072,
+      "versionCode": 131073,
       "updatelogs": [
+        {
+          "version": "2.0.1",
+          "content": "紧急修复注入失败问题"
+        },
         {
           "version": "2.0.0",
           "content": "请注意Redmi Watch 6 的适配固件版本为3.100.031，非3.100.043！如需使用请自行降级。"
